@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="510" viewBox="0 0 920 510">
+<rect width="920" height="510" fill="#fafbfc"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#203442">
+<text x="36" y="35" font-size="12" font-weight="bold" letter-spacing="1.4" fill="#526b76">FICTIONAL DEMONSTRATION | NOT STUDY RESULTS</text>
+<text x="36" y="68" font-size="25" font-weight="bold">Adult kidney function screening</text>
+<text x="36" y="91" font-size="14" fill="#647786">Eligible eGFR records: 57 | CKD-EPI 2021</text>
+<rect x="30" y="115" width="480" height="340" rx="8" fill="white" stroke="#d9e2e8"/>
+<rect x="526" y="115" width="364" height="340" rx="8" fill="white" stroke="#d9e2e8"/>
+<text x="52" y="146" font-size="16" font-weight="bold">Recalculated GFR categories</text>
+<text x="548" y="146" font-size="16" font-weight="bold">Nominal threshold comparison</text>
+<text x="52" y="193" font-size="14">G1</text>
+<rect x="102" y="176" width="300" height="24" rx="3" fill="#edf1f3"/>
+<rect x="102" y="176" width="47.37" height="24" rx="3" fill="#398475"/>
+<text x="412" y="193" font-size="13">9 (15.8%)</text>
+<text x="52" y="235" font-size="14">G2</text>
+<rect x="102" y="218" width="300" height="24" rx="3" fill="#edf1f3"/>
+<rect x="102" y="218" width="52.63" height="24" rx="3" fill="#398475"/>
+<text x="412" y="235" font-size="13">10 (17.5%)</text>
+<text x="52" y="277" font-size="14">G3a</text>
+<rect x="102" y="260" width="300" height="24" rx="3" fill="#edf1f3"/>
+<rect x="102" y="260" width="31.58" height="24" rx="3" fill="#bd7849"/>
+<text x="412" y="277" font-size="13">6 (10.5%)</text>
+<text x="52" y="319" font-size="14">G3b</text>
+<rect x="102" y="302" width="300" height="24" rx="3" fill="#edf1f3"/>
+<rect x="102" y="302" width="36.84" height="24" rx="3" fill="#bd7849"/>
+<text x="412" y="319" font-size="13">7 (12.3%)</text>
+<text x="52" y="361" font-size="14">G4</text>
+<rect x="102" y="344" width="300" height="24" rx="3" fill="#edf1f3"/>
+<rect x="102" y="344" width="57.89" height="24" rx="3" fill="#bd7849"/>
+<text x="412" y="361" font-size="13">11 (19.3%)</text>
+<text x="52" y="403" font-size="14">G5</text>
+<rect x="102" y="386" width="300" height="24" rx="3" fill="#edf1f3"/>
+<rect x="102" y="386" width="73.68" height="24" rx="3" fill="#bd7849"/>
+<text x="412" y="403" font-size="13">14 (24.6%)</text>
+<text x="548" y="187" font-size="14">Historical G3–G5</text>
+<rect x="548" y="202" width="295" height="27" rx="3" fill="#edf1f3"/>
+<rect x="548" y="202" width="124.21" height="27" rx="3" fill="#738c9d"/>
+<text x="548" y="249" font-size="17" font-weight="bold">24/57 (42.1%)</text>
+<text x="548" y="292" font-size="14">Recalculated &lt;60</text>
+<rect x="548" y="307" width="295" height="27" rx="3" fill="#edf1f3"/>
+<rect x="548" y="307" width="196.67" height="27" rx="3" fill="#bd7849"/>
+<text x="548" y="354" font-size="17" font-weight="bold">38/57 (66.7%)</text>
+<text x="548" y="417" font-size="14">Agreement: 75.4386% | κ: 0.5333</text>
+<text x="36" y="484" font-size="13" fill="#647786">Single screening eGFR is not a diagnosis of chronic kidney disease.</text>
+</g></svg>

@@ -1,0 +1,16 @@
+# Restricted project data and outputs
+/private_outputs/
+/data/
+/results/
+/logs/
+*.xlsx
+*.xls
+*.csv
+*.parquet
+*.pkl
+*.ipynb
+*.pdf
+*.docx
+__pycache__/
+.venv/
+.env

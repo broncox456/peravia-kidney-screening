@@ -1,0 +1,350 @@
+{
+  "metadata": {
+    "mode": "fictional demonstration",
+    "not_clinical_evidence": true
+  },
+  "flow": {
+    "clinical_records": 60,
+    "age_missing_or_invalid": 0,
+    "under18": 3,
+    "adults": 57,
+    "adults_with_valid_egfr": 57,
+    "adults_with_missing_or_invalid_egfr": 0,
+    "unknown_legacy_label_among_eligible": 0
+  },
+  "adults": {
+    "age": {
+      "n": 57,
+      "mean": 51.6667,
+      "sd": 11.0005,
+      "median": 50.0,
+      "q1": 43.0,
+      "q3": 60.0
+    },
+    "female": {
+      "n": 30,
+      "denominator": 57,
+      "percent": 52.6316,
+      "wilson95_percent": [
+        39.918,
+        65.0128
+      ]
+    },
+    "hypertension": {
+      "n": 19,
+      "denominator": 57,
+      "percent": 33.3333,
+      "wilson95_percent": [
+        22.4938,
+        46.2775
+      ]
+    },
+    "diabetes": {
+      "n": 12,
+      "denominator": 57,
+      "percent": 21.0526,
+      "wilson95_percent": [
+        12.4745,
+        33.2861
+      ]
+    },
+    "egfr_below60": {
+      "n": 38,
+      "denominator": 57,
+      "percent": 66.6667,
+      "wilson95_percent": [
+        53.7225,
+        77.5062
+      ]
+    },
+    "egfr": {
+      "n": 57,
+      "mean": 46.0538,
+      "sd": 35.0895,
+      "median": 35.6301,
+      "q1": 15.4546,
+      "q3": 71.769
+    },
+    "g_categories": {
+      "G1": {
+        "n": 9,
+        "denominator": 57,
+        "percent": 15.7895,
+        "wilson95_percent": [
+          8.5358,
+          27.3632
+        ]
+      },
+      "G2": {
+        "n": 10,
+        "denominator": 57,
+        "percent": 17.5439,
+        "wilson95_percent": [
+          9.8189,
+          29.3674
+        ]
+      },
+      "G3a": {
+        "n": 6,
+        "denominator": 57,
+        "percent": 10.5263,
+        "wilson95_percent": [
+          4.9145,
+          21.1228
+        ]
+      },
+      "G3b": {
+        "n": 7,
+        "denominator": 57,
+        "percent": 12.2807,
+        "wilson95_percent": [
+          6.0781,
+          23.2464
+        ]
+      },
+      "G4": {
+        "n": 11,
+        "denominator": 57,
+        "percent": 19.2982,
+        "wilson95_percent": [
+          11.1327,
+          31.3407
+        ]
+      },
+      "G5": {
+        "n": 14,
+        "denominator": 57,
+        "percent": 24.5614,
+        "wilson95_percent": [
+          15.2328,
+          37.1023
+        ]
+      }
+    }
+  },
+  "historical_comparison": {
+    "same_nominal_threshold": {
+      "n": 57,
+      "both_negative": 19,
+      "recalculated_only": 14,
+      "historical_only": 0,
+      "both_positive": 24,
+      "agreement_percent": 75.4386,
+      "kappa": 0.5333,
+      "historical_positive": {
+        "n": 24,
+        "denominator": 57,
+        "percent": 42.1053,
+        "wilson95_percent": [
+          30.1876,
+          55.0199
+        ]
+      },
+      "recalculated_positive": {
+        "n": 38,
+        "denominator": 57,
+        "percent": 66.6667,
+        "wilson95_percent": [
+          53.7225,
+          77.5062
+        ]
+      }
+    },
+    "different_constructs_exploratory": {
+      "n": 57,
+      "both_negative": 19,
+      "recalculated_only": 2,
+      "historical_only": 0,
+      "both_positive": 36,
+      "agreement_percent": 96.4912,
+      "kappa": 0.9231,
+      "historical_positive": {
+        "n": 36,
+        "denominator": 57,
+        "percent": 63.1579,
+        "wilson95_percent": [
+          50.1778,
+          74.4764
+        ]
+      },
+      "recalculated_positive": {
+        "n": 38,
+        "denominator": 57,
+        "percent": 66.6667,
+        "wilson95_percent": [
+          53.7225,
+          77.5062
+        ]
+      }
+    },
+    "stage_cross_tab": {
+      "Normal": {
+        "G1": 9,
+        "G2": 10,
+        "G3a": 2,
+        "G3b": 0,
+        "G4": 0,
+        "G5": 0
+      },
+      "G1-G2": {
+        "G1": 0,
+        "G2": 0,
+        "G3a": 4,
+        "G3b": 7,
+        "G4": 1,
+        "G5": 0
+      },
+      "G3": {
+        "G1": 0,
+        "G2": 0,
+        "G3a": 0,
+        "G3b": 0,
+        "G4": 10,
+        "G5": 2
+      },
+      "G4": {
+        "G1": 0,
+        "G2": 0,
+        "G3a": 0,
+        "G3b": 0,
+        "G4": 0,
+        "G5": 0
+      },
+      "G5": {
+        "G1": 0,
+        "G2": 0,
+        "G3a": 0,
+        "G3b": 0,
+        "G4": 0,
+        "G5": 12
+      }
+    }
+  },
+  "linkage": {
+    "survey_records": 20,
+    "matched_keys": 20,
+    "unmatched_survey": 0,
+    "overlap_fields_complete": 20,
+    "exact_age_sex_locality": 20,
+    "age_discordance": 0,
+    "sex_discordance": 0,
+    "locality_discordance": 0,
+    "eligible_adult_links": 19
+  },
+  "survey_all_responses": {
+    "insurance": {
+      "n": 10,
+      "denominator": 20,
+      "percent": 50.0,
+      "wilson95_percent": [
+        29.9298,
+        70.0702
+      ]
+    },
+    "preventive_information": {
+      "n": 10,
+      "denominator": 20,
+      "percent": 50.0,
+      "wilson95_percent": [
+        29.9298,
+        70.0702
+      ]
+    },
+    "economic_barrier": {
+      "n": 10,
+      "denominator": 20,
+      "percent": 50.0,
+      "wilson95_percent": [
+        29.9298,
+        70.0702
+      ]
+    },
+    "geographic_barrier": {
+      "n": 10,
+      "denominator": 20,
+      "percent": 50.0,
+      "wilson95_percent": [
+        29.9298,
+        70.0702
+      ]
+    },
+    "nephrology_visits": {
+      "n": 20,
+      "mean": 2.0,
+      "sd": 1.451,
+      "median": 2.0,
+      "q1": 1.0,
+      "q3": 3.0
+    },
+    "no_nephrology_visits": {
+      "n": 4,
+      "denominator": 20,
+      "percent": 20.0,
+      "wilson95_percent": [
+        8.0658,
+        41.6017
+      ]
+    }
+  },
+  "survey_consistent_adult_links": {
+    "insurance": {
+      "n": 9,
+      "denominator": 19,
+      "percent": 47.3684,
+      "wilson95_percent": [
+        27.3298,
+        68.2922
+      ]
+    },
+    "preventive_information": {
+      "n": 10,
+      "denominator": 19,
+      "percent": 52.6316,
+      "wilson95_percent": [
+        31.7078,
+        72.6702
+      ]
+    },
+    "economic_barrier": {
+      "n": 9,
+      "denominator": 19,
+      "percent": 47.3684,
+      "wilson95_percent": [
+        27.3298,
+        68.2922
+      ]
+    },
+    "geographic_barrier": {
+      "n": 10,
+      "denominator": 19,
+      "percent": 52.6316,
+      "wilson95_percent": [
+        31.7078,
+        72.6702
+      ]
+    },
+    "nephrology_visits": {
+      "n": 19,
+      "mean": 2.1053,
+      "sd": 1.4101,
+      "median": 2.0,
+      "q1": 1.0,
+      "q3": 3.0
+    },
+    "no_nephrology_visits": {
+      "n": 3,
+      "denominator": 19,
+      "percent": 15.7895,
+      "wilson95_percent": [
+        5.5205,
+        37.5655
+      ]
+    }
+  },
+  "quality": {
+    "potassium_above10_requires_source_review": null,
+    "urine_albumin_codebook_required": true,
+    "chronicity_verified": false,
+    "creatinine_unit_and_assay_require_source_confirmation": true
+  }
+}
